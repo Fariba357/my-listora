@@ -1,11 +1,10 @@
-
+import { calculateTotal } from "./calculateTotal";
 
 export function Total({ items }) {
-    let total = items.reduce((total, item) => {
-        return total + (Number(item.price) || 0);
-    }, 0);
+    let total = calculateTotal(items);
 
     return (
+        
         <div>Total Expenses: {total}</div>
     );
 }
