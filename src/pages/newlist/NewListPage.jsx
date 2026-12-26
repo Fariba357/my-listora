@@ -1,15 +1,26 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { AddItem } from "./AddItem";
 import { MyShoppingItems } from "./MyShoppingItems";
 import { ListName } from "./ListName";
 import { Total } from "./Total";
-import { calculateTotal } from "./calculateTotal";
 import { CompleteList } from "./CompleteList";
 
 export function NewListPage() {
-  const [items, setItems] = useState([]);
+  const [listName, setListName] = useState(() => {
+    return localStorage.getItem("activeListName") || "";
+  });
 
-  const [listName, setListName] = useState("");
+  const [items, setItems] = useState(() => {
+    return JSON.parse(localStorage.getItem("activeItems")) || [];
+  });
+
+  useEffect(() => {
+    localStorage.setItem("activeItems", JSON.stringify(items));
+  }, [items]);
+
+  useEffect(() => {
+    localStorage.setItem("activeListName", listName);
+  }, [listName]);
 
   function handleAddItem(newItem, newQuantity) {
     setItems([
@@ -23,40 +34,6 @@ export function NewListPage() {
     ]);
   }
 
-
-
-  function handleCompleteList() {
-    if (!listName.trim()) {
-    alert("Please enter a shopping list name.");
-    return;
-}
-
-if (items.length === 0) {
-    alert("Please add at least one item.");
-    return;
-}
-
-
-    let total = calculateTotal(items);
-    let previousLists = JSON.parse(localStorage.getItem("previousLists")) || [];
-
-    let completedList = {
-      listName: listName,
-      items: items,
-      total: total,
-    };
-
-    previousLists.push(completedList);
-
-    localStorage.setItem("previousLists", JSON.stringify(previousLists));
-
-    setItems([]);
-    setListName("");
-    alert("Your shopping list has been saved successfully!");
-  }
-
-
-
   return (
     <main>
       <h1>New Shopping List</h1>
@@ -64,7 +41,11 @@ if (items.length === 0) {
       <AddItem onAddItem={handleAddItem} />
       <MyShoppingItems items={items} setItems={setItems} />
       <Total items={items} />
-      <CompleteList onComplete={handleCompleteList}
+      <CompleteList
+        items={items}
+        listName={listName}
+        setItems={setItems}
+        setListName={setListName}
       />
     </main>
   );
