@@ -2,6 +2,7 @@ import { useState } from "react";
 import {AddItem} from './AddItem';
 import { MyShoppingItems } from "./MyShoppingItems";
 import { ListName } from "./ListName";
+import { Total } from "./Total";
 
 
 export function NewListPage(){
@@ -28,6 +29,7 @@ export function NewListPage(){
             <ListName listName={listName} setListName={setListName} />
             <AddItem onAddItem={handleAddItem} />
             <MyShoppingItems items={items} setItems={setItems} />
+            <Total items={items} />
 
                <button>Complete List</button>
         </main>
