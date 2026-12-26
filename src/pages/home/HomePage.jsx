@@ -8,7 +8,7 @@ export function HomePage(){
         <section>
             <h2>Start a New Shopping List</h2>
             <p>Create a list of everything you need to buy.</p>
-            <Link to="/newlist">Create New List</Link>
+            <Link to="/active">Active Shopping List</Link>
         </section>
 
 

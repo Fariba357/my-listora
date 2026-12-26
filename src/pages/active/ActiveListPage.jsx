@@ -5,7 +5,7 @@ import { ListName } from "./ListName";
 import { Total } from "./Total";
 import { CompleteList } from "./CompleteList";
 
-export function NewListPage() {
+export function ActiveListPage() {
   const [listName, setListName] = useState(() => {
     return localStorage.getItem("activeListName") || "";
   });
