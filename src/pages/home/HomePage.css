@@ -1,8 +1,13 @@
 
+.home-page {
+    padding-top: 8px;
+}
+
 .home-page > h1 {
     color: #26332B;
     margin-bottom: 12px;
     text-align: center;
+    
 }
 
 .home-page > p {
@@ -27,7 +32,7 @@
 .home-cards {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    gap: 24px;
+    gap: 20px;
 }
 
 .home-cards section {

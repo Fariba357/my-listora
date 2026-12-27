@@ -1,6 +1,14 @@
-
+import logo from "../assets/listora-logo.png";
+import { Link } from "react-router";
+import "./Header.css";
 export function Header(){
     return(
-        <header>My Listora</header>
+        <header>
+            <Link to="/">
+            <img src={logo} alt="My Listora logo" />
+            My Listora
+            </Link>
+        </header>
+        
     );
 }
