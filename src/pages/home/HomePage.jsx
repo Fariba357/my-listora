@@ -9,9 +9,11 @@ export function HomePage(){
         <h1>Welcome to My Listora</h1>
         <p>Keep your shopping organized and your expenses under control.</p>
 
+        <div className="home-cards">
             <ActiveListSection />
             <PreviousListsSection />
             <LifetimeExpensesSection />
+        </div>
         
         </main>
     );
