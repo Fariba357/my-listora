@@ -4,6 +4,7 @@ import { MyShoppingItems } from "./MyShoppingItems";
 import { ListName } from "./ListName";
 import { Total } from "./Total";
 import { CompleteList } from "./CompleteList";
+import './ActiveListPage.css';
 
 export function ActiveListPage() {
   const [listName, setListName] = useState(() => {
@@ -35,8 +36,7 @@ export function ActiveListPage() {
   }
 
   return (
-    <main>
-      <h1>New Shopping List</h1>
+    <main className="active-list-page">
       <ListName listName={listName} setListName={setListName} />
       <AddItem onAddItem={handleAddItem} />
       <MyShoppingItems items={items} setItems={setItems} />

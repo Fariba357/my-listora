@@ -31,5 +31,9 @@ export function CompleteList({ items, listName, setItems, setListName }) {
     alert("Your shopping list has been saved successfully!");
   }
 
-  return <button onClick={handleCompleteList}>Complete List</button>;
+ return (
+    <div className="complete-list">
+        <button onClick={handleCompleteList}>Complete List</button>
+    </div>
+);
 }

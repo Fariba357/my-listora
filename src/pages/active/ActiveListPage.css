@@ -1,0 +1,270 @@
+
+.active-list-page {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.active-list-page h1 {
+    text-align: center;
+    color: #26332B;
+    margin-bottom: 15px;
+}
+
+/* Shopping list name */
+
+.list-name {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 40px;
+    align-items: center;
+}
+
+.list-name input {
+    width: 100%;
+    max-width: 450px;
+    text-align: center;
+}
+
+/* Add items section */
+
+.add-item {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 28px;
+    margin-left: auto;
+    margin-right: auto;
+    width: 100%;
+    max-width: 600px;
+    align-items: center;
+}
+
+.add-item input {
+    width: 100%;
+    max-width: 450px;
+    padding: 11px 12px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Shopping items section */
+
+.shopping-items {
+    background-color: #FFFFFF;
+    padding: 22px;
+    border: 1px solid #E3E9E2;
+    border-radius: 10px;
+    margin-bottom: 28px;
+}
+
+.shopping-items h2 {
+    color: #26332B;
+    margin-bottom: 20px;
+}
+
+.shopping-items-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+/* Individual shopping item */
+
+.shopping-item {
+    background-color: #F8FAF8;
+    border: 1px solid #E3E9E2;
+    border-radius: 8px;
+    padding: 16px;
+}
+
+.shopping-item-details {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+/* Item name and quantity boxes */
+
+.item-details {
+    display: flex;
+    gap: 10px;
+    flex: 1;
+    min-width: 250px;
+}
+
+.item-name {
+    flex: 1;
+    min-width: 100px;
+    font-weight: 600;
+    color: #26332B;
+    background-color: #FFFFFF;
+    border: 1px solid #D5DDD5;
+    border-radius: 6px;
+    padding: 9px 11px;
+    min-height: 40px;
+}
+
+.item-quantity {
+    min-width: 90px;
+    text-align: center;
+    color: #526057;
+    background-color: #FFFFFF;
+    border: 1px solid #D5DDD5;
+    border-radius: 6px;
+    padding: 9px 11px;
+}
+
+/* Price input and status dropdown */
+
+.shopping-item-details input {
+    width: 120px;
+}
+
+.shopping-item-details select {
+    width: 150px;
+    margin-bottom: 0;
+}
+
+/* Save button */
+
+.shopping-item-details button {
+    padding: 8px 14px;
+    font-size: 14px;
+}
+
+/* Shopping items header */
+
+.shopping-items-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 9px 12px;
+    margin-bottom: 14px;
+    background-color: #EAF0EB;
+    border-radius: 8px;
+    color: #26332B;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.header-item-details {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex: 1;
+    min-width: 250px;
+}
+
+.header-item-details span:first-child {
+    flex: 1;
+}
+
+.header-item-details span:last-child {
+    width: 125px;
+    text-align: center;
+}
+
+.header-price {
+    width: 120px;
+    padding-left: 14px;
+}
+
+.header-save {
+    width: 66px;
+}
+
+.header-status {
+    width: 150px;
+    padding-left: 14px;
+}
+
+
+
+.total-expenses {
+    background-color: #EAF0EB;
+    padding: 12px 15px;
+    border-radius: 8px;
+    text-align: left;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #26332B;
+    margin-bottom: 15px;
+}
+
+
+
+.complete-list {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+.complete-list button {
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+
+
+/* Mobile responsive design */
+
+@media (max-width: 600px) {
+
+    .shopping-items {
+        padding: 14px;
+    }
+
+    .shopping-items h2 {
+        font-size: 1.3rem;
+    }
+
+    .shopping-item {
+        padding: 12px;
+    }
+
+    .shopping-item-details {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        gap: 10px;
+    }
+
+    .item-details {
+        grid-column: 1 / -1;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) 100px;
+        gap: 8px;
+        min-width: 0;
+    }
+
+    .item-name {
+        min-width: 0;
+        overflow-wrap: anywhere;
+    }
+
+    .item-quantity {
+        min-width: 0;
+    }
+
+    .shopping-item-details input {
+        width: 100%;
+        min-width: 0;
+        grid-column: 1;
+    }
+
+    .shopping-item-details button {
+        grid-column: 2;
+        justify-self: stretch;
+    }
+
+    .shopping-item-details select {
+        grid-column: 1 / -1;
+        width: 100%;
+    }
+
+    .shopping-items-header {
+        display: none;
+    }
+}

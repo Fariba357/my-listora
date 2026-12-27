@@ -3,12 +3,15 @@
     padding-top: 8px;
 }
 
-.home-page > h1 {
+.home-page > h2 {
     color: #26332B;
-    margin-bottom: 12px;
+    margin-bottom: 22px;
     text-align: center;
     
 }
+
+    
+
 
 .home-page > p {
     margin-bottom: 32px;

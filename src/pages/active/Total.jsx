@@ -5,6 +5,8 @@ export function Total({ items }) {
 
     return (
         
-        <div>Total Expenses: {total}</div>
+        <div className="total-expenses">
+    Total Expenses: {total}
+</div>
     );
 }

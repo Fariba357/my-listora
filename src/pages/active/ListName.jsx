@@ -1,7 +1,7 @@
 export function ListName({ listName, setListName }) {
   return (
-    <>
-      <label>Shopping List Name: </label>
+    <div className="list-name">
+      <h1>Shopping List</h1>
       <input
         type="text"
         onChange={(event) => {
@@ -10,6 +10,6 @@ export function ListName({ listName, setListName }) {
         value={listName}
         placeholder="Enter the name of the list"
       />
-    </>
+    </div>
   );
 }

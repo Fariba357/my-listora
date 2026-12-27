@@ -17,10 +17,7 @@ export function AddItem({ onAddItem }){
 
 
     return(
-        <>
-
-  <h2>Add Items</h2>
-
+        <div className = "add-item"> 
             <input type="text" value={newItem} onChange={(event)=>{
                 setNewItem(event.target.value)
             }} placeholder="Enter item name" />
@@ -28,7 +25,7 @@ export function AddItem({ onAddItem }){
             <input type="text" value={newQuantity} onChange={(event)=>{setNewQuantity(event.target.value)}} placeholder="Quantity"/>
             
             <button onClick={handleAddItem}>Add Item</button>
-            </>
+            </div>
            
     );
 }

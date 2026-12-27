@@ -38,15 +38,31 @@ export function MyShoppingItems({ items, setItems }) {
   }
 
   return (
-    <>
+    <div className="shopping-items">
       <h2>My Shopping Items</h2>
 
-      <div>
+      <div className="shopping-items-header">
+    <div className="header-item-details">
+        <span>Item Name</span>
+        <span>Quantity</span>
+    </div>
+
+    <span className="header-price">Price</span>
+    <span className="header-save"></span>
+    <span className="header-status">Status</span>
+</div>
+
+      <div className="shopping-items-list">
         {items.map((item, index) => {
           return (
-            <div key={item.name}>
-              <div>
-                {item.name} {item.quantity}
+            <div className="shopping-item" key={item.name}>
+              <div className="shopping-item-details">
+                <div className="item-details">
+
+    <span className="item-name">{item.name}</span>
+    <span className="item-quantity">{item.quantity}</span>
+
+                  </div>
                 <input
                   type="number"
                   onChange={(event) =>
@@ -74,6 +90,6 @@ export function MyShoppingItems({ items, setItems }) {
           );
         })}
       </div>
-    </>
+    </div>
   );
 }
