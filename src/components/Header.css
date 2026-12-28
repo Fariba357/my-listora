@@ -4,8 +4,8 @@ header {
     padding: 6px 50px;
     border-bottom: 1px solid #E3E9E2;
     display: flex;
-    align-items: center;
     width: 100%;
+    justify-content: space-between;
 }
 
 header a {
@@ -28,6 +28,17 @@ header img {
     padding: 0;
 }
 
+header .about-link {
+    color: #26332B;
+    text-decoration: none;
+    font-size: 1.2rem;
+    font-weight: 600;
+    padding: 8px 12px;
+}
+
+header .about-link:hover {
+    color: #6D9279;
+}
 
 @media (max-width: 600px) {
     header {

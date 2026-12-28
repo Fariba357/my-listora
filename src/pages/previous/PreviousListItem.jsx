@@ -18,7 +18,7 @@ export function PreviousListItem({previousListItem, previousLists, setPreviousLi
     localStorage.setItem("previousLists", JSON.stringify(updatedLists));
 }
     return(
-        <>
+        <div className="previous-list-item">
         <h2 onClick={()=>setShowDetails(!showDetails)}>{previousListItem.listName}</h2>
         <p>{previousListItem.total}</p>
         <button onClick={handleDelete}>Delete List</button>
@@ -28,6 +28,6 @@ export function PreviousListItem({previousListItem, previousLists, setPreviousLi
         <PreviousListDetails previousListItem={previousListItem} />
         
      )}
-        </>
+        </div>
     );
 }

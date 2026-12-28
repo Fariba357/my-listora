@@ -1,0 +1,248 @@
+
+/* Previous Lists Page */
+
+.previous-lists-page {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.previous-lists-page h1 {
+    text-align: center;
+    color: #26332B;
+    margin-bottom: 28px;
+}
+
+/* Previous Lists Container */
+
+.previous-lists {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+/* Individual Previous List Card */
+
+.previous-list-item {
+    background-color: #FFFFFF;
+    border: 1px solid #E3E9E2;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(38, 51, 43, 0.06);
+}
+
+/* List Name */
+
+.previous-list-item h2 {
+    color: #26332B;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+/* Total Expenses */
+
+.previous-list-item p {
+    color: #526057;
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+
+/* Delete List Button */
+
+.previous-list-item button {
+    background-color: #8B3A3A;
+    padding: 8px 16px;
+    font-size: 14px;
+    border-radius: 6px;
+}
+
+.previous-list-item button:hover {
+    background-color: #A94A4A;
+}
+
+/* Expanded Shopping Details */
+
+.previous-list-details {
+    margin-top: 20px;
+    padding: 16px;
+    background-color: #F8FAF8;
+    border: 1px solid #E3E9E2;
+    border-radius: 8px;
+}
+
+.previous-list-details h3 {
+    color: #26332B;
+    margin-bottom: 14px;
+    font-size: 1.1rem;
+}
+
+/* Shopping Items Header */
+
+.previous-list-details .shopping-items-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 9px 12px;
+    margin-bottom: 14px;
+    background-color: #EAF0EB;
+    border-radius: 8px;
+    color: #26332B;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.previous-list-details .header-item-details {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex: 1;
+    min-width: 250px;
+}
+
+.previous-list-details .header-item-details span:first-child {
+    flex: 1;
+}
+
+.previous-list-details .header-item-details span:last-child {
+    width: 125px;
+    text-align: center;
+}
+
+.previous-list-details .header-price {
+    width: 120px;
+    padding-left: 14px;
+}
+
+.previous-list-details .header-status {
+    width: 150px;
+    padding-left: 14px;
+}
+
+/* Shopping Items List */
+
+.previous-list-details .shopping-items-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+/* Individual Shopping Item */
+
+.previous-list-details .shopping-item {
+    background-color: #FFFFFF;
+    border: 1px solid #E3E9E2;
+    border-radius: 8px;
+    padding: 16px;
+}
+
+.previous-list-details .shopping-item-details {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: nowrap;
+}
+
+/* Item Name and Quantity */
+
+.previous-list-details .item-details {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex: 1;
+    min-width: 250px;
+}
+
+.previous-list-details .item-name {
+    flex: 1;
+    min-width: 100px;
+}
+
+.previous-list-details .item-quantity {
+    width: 125px;
+    min-width: 125px;
+}
+
+/* Price */
+
+.previous-list-details .item-price {
+    width: 120px;
+    min-width: 120px;
+    padding: 9px 11px;
+    text-align: center;
+    background-color: #FFFFFF;
+    border: 1px solid #D5DDD5;
+    border-radius: 6px;
+    color: #526057;
+}
+
+/* Status */
+
+.previous-list-details .item-status {
+    width: 150px;
+    min-width: 150px;
+    padding: 9px 11px;
+    text-align: center;
+    background-color: #FFFFFF;
+    border: 1px solid #D5DDD5;
+    border-radius: 6px;
+    color: #526057;
+}
+
+/* Mobile Responsive Design */
+
+@media (max-width: 600px) {
+
+    .previous-list-item {
+        padding: 14px;
+    }
+
+    .previous-list-details {
+        padding: 12px;
+    }
+
+    .previous-list-details h3 {
+        font-size: 1.1rem;
+    }
+
+    .previous-list-details .shopping-items-header {
+        display: none;
+    }
+
+    .previous-list-details .shopping-item {
+        padding: 12px;
+    }
+
+    .previous-list-details .shopping-item-details {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 10px;
+    }
+
+    .previous-list-details .item-details {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) 100px;
+        gap: 8px;
+        min-width: 0;
+    }
+
+    .previous-list-details .item-name {
+        min-width: 0;
+        overflow-wrap: anywhere;
+    }
+
+    .previous-list-details .item-quantity {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .previous-list-details .item-price {
+        width: 100%;
+        min-width: 0;
+        text-align: left;
+    }
+
+    .previous-list-details .item-status {
+        width: 100%;
+        min-width: 0;
+    }
+}

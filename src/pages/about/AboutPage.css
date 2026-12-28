@@ -1,0 +1,39 @@
+.about-page h1 {
+    text-align: center;
+    color: #26332B;
+    margin-bottom: 30px;
+}
+
+.about-intro {
+    background-color: #FFFFFF;
+    border: 1px solid #E3E9E2;
+    border-radius: 10px;
+    padding: 28px;
+    box-shadow: 0 2px 8px rgba(38, 51, 43, 0.06);
+}
+
+.about-intro p {
+    color: #526057;
+    font-size: 1rem;
+    line-height: 1.8;
+    margin-bottom: 18px;
+}
+
+.about-intro h3 {
+    color: #26332B;
+    font-size: 1.1rem;
+    font-weight: 600;
+    line-height: 1.6;
+    margin-top: 24px;
+    margin-bottom: 0;
+}
+
+@media (max-width: 600px) {
+    .about-intro {
+        padding: 20px;
+    }
+
+    .about-page h1 {
+        font-size: 1.7rem;
+    }
+}

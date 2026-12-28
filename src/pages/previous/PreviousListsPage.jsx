@@ -1,5 +1,6 @@
 import {useState} from 'react';
 import {PreviousLists} from './PreviousLists';
+import "./PreviousListsPage.css";
 
 export function PreviousListsPage(){
 
@@ -8,7 +9,7 @@ export function PreviousListsPage(){
 });
 
   return (
-    <main>
+    <main className="previous-lists-page">
         <h1>Previous Shopping Lists</h1>
         <PreviousLists
     previousLists={previousLists}
