@@ -1,4 +1,3 @@
-
 .active-list-page {
     max-width: 800px;
     margin: 0 auto;
@@ -180,7 +179,7 @@
     padding-left: 14px;
 }
 
-
+/* Total expenses */
 
 .total-expenses {
     background-color: #EAF0EB;
@@ -193,23 +192,149 @@
     margin-bottom: 15px;
 }
 
+/* Complete and share buttons */
 
-
-.complete-list {
+.list-actions {
     display: flex;
     justify-content: center;
+    align-items: flex-start;
+    gap: 16px;
     margin-bottom: 30px;
 }
 
-.complete-list button {
-    padding: 10px 20px;
+.complete-list,
+.share-list {
+    width: 180px;
+    flex: 0 0 180px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 0;
+}
+
+.complete-list button,
+.share-list > button {
+    width: 100%;
+    padding: 10px 12px;
     font-size: 16px;
     font-weight: 600;
 }
 
+.share-list {
+    position: relative;
+    flex-direction: column;
+}
+
+.share-list > button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+/* Share dropdown options */
+
+.share-options {
+    position: absolute;
+    top: calc(100% + 10px);
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 10;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    width: 180px;
+}
+
+.share-options button {
+    width: 100%;
+    padding: 8px 14px;
+    background-color: #FFFFFF;
+    color: #26332B;
+    border: 1px solid #D5DDD5;
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
+}
+
+.share-options button:hover {
+    background-color: #EAF0EB;
+}
 
 
-/* Mobile responsive design */
+
+.text-share-options {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 10px;
+    width: 300px;
+    margin-top: 10px;
+    margin-left: 50%;
+    transform: translateX(-50%);
+    padding: 12px;
+    background-color: #EAF0EB;
+    border-radius: 8px;
+}
+
+.text-share-options button {
+    flex: 1;
+    min-width: 0;
+    padding: 6px 6px;
+    font-size: 12px;
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+}
+
+.text-share-options button svg {
+    width: 18px;
+    height: 18px;
+    min-width: 18px;
+    min-height: 18px;
+    flex-shrink: 0;
+    display: block;
+    
+}
+
+.share-image {
+    position: absolute;
+    left: -9999px;
+    width: 800px;
+    padding: 30px;
+    background-color: #FFFFFF;
+    box-sizing: border-box;
+}
+
+.share-image .shopping-items-header,
+.share-image .shopping-item-details {
+    flex-wrap: nowrap;
+}
+
+.share-image .shopping-items-list {
+    gap: 14px;
+}
+
+.share-image .shopping-item-details input {
+    width: 120px;
+    flex-shrink: 0;
+}
+
+.share-image .shopping-item-details button {
+    width: 66px;
+    flex-shrink: 0;
+}
+
+.share-image .shopping-item-details select {
+    width: 150px;
+    flex-shrink: 0;
+}
+
+
+
 
 @media (max-width: 600px) {
 
@@ -267,4 +392,48 @@
     .shopping-items-header {
         display: none;
     }
+
+  
+
+    .list-actions {
+        gap: 10px;
+    }
+
+    .complete-list,
+    .share-list {
+        width: calc(50% - 5px);
+        flex: 0 0 calc(50% - 5px);
+        min-width: 0;
+    }
+
+    .complete-list button,
+    .share-list > button {
+        width: 100%;
+        padding: 11px 6px;
+        font-size: 14px;
+    }
+
+ 
+
+    .share-options {
+        width: 100%;
+    }
+
+    .share-options button {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .text-share-options {
+        width: 100%;
+        gap: 8px;
+        padding: 10px;
+    }
+
+    .text-share-options {
+    width: 280px;
+    max-width: calc(100vw - 30px);
+    gap: 6px;
+    padding: 10px;
+}
 }

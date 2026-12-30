@@ -1,5 +1,5 @@
 
-export function LifetimeExpensesSection(){
+export function LifetimeExpensesSection({ t }){
         const previousLists = JSON.parse(localStorage.getItem("previousLists")) || [];
 
         const lifetimeTotal = previousLists.reduce((total, list) => {
@@ -7,9 +7,9 @@ export function LifetimeExpensesSection(){
         }, 0);
     return(
         <section>
-            <h2>Total Lifetime Expenses</h2>
-            <p>See how much you have spent across all your completed shopping lists.</p>
-            <div>Total Lifetime Expenses: {lifetimeTotal.toFixed(2)}</div>
+            <h2>{t.lifetimeExpensesTitle}</h2>
+<p>{t.lifetimeExpensesDescription}</p>
+<div>{t.lifetimeExpensesLabel} {lifetimeTotal.toFixed(2)}</div>
         </section>
     );
 }

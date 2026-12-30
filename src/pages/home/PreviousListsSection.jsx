@@ -1,10 +1,10 @@
 import { Link } from "react-router";
 
-export function PreviousListsSection(){
+export function PreviousListsSection({ t }){
     return(
         <section>
-    <h2><Link to="/previous">View Previous Lists</Link></h2>
-    <p>View your completed shopping lists, review purchased items, and check your past expenses.</p>
+   <h2><Link to="/previous">{t.previousListsTitle}</Link></h2>
+<p>{t.previousListsDescription}</p>
      
     </section>
     );

@@ -3,8 +3,10 @@ import { AddItem } from "./AddItem";
 import { MyShoppingItems } from "./MyShoppingItems";
 import { ListName } from "./ListName";
 import { Total } from "./Total";
+import { ShareList } from "./ShareList";
 import { CompleteList } from "./CompleteList";
 import './ActiveListPage.css';
+
 
 export function ActiveListPage() {
   const [listName, setListName] = useState(() => {
@@ -41,12 +43,15 @@ export function ActiveListPage() {
       <AddItem onAddItem={handleAddItem} />
       <MyShoppingItems items={items} setItems={setItems} />
       <Total items={items} />
+      <div className="list-actions">
+      <ShareList listName={listName} items={items} />
       <CompleteList
         items={items}
         listName={listName}
         setItems={setItems}
         setListName={setListName}
       />
+      </div>
     </main>
   );
 }

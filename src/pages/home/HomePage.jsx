@@ -3,15 +3,15 @@ import { PreviousListsSection } from "./PreviousListsSection";
 import { LifetimeExpensesSection } from "./LifetimeExpensesSection";
 import "./HomePage.css";
 
-export function HomePage(){
+export function HomePage({ t }){
     return(
         <main className="home-page">
-        <h2>Keep your shopping organized and your expenses under control.</h2>
+        <h2>{t.homeDescription}</h2>
 
         <div className="home-cards">
-            <ActiveListSection />
-            <PreviousListsSection />
-            <LifetimeExpensesSection />
+           <ActiveListSection t={t} />
+<PreviousListsSection t={t} />
+<LifetimeExpensesSection t={t} />
         </div>
         
         </main>
