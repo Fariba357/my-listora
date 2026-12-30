@@ -8,7 +8,7 @@ import { CompleteList } from "./CompleteList";
 import './ActiveListPage.css';
 
 
-export function ActiveListPage() {
+export function ActiveListPage({ t, language }) {
   const [listName, setListName] = useState(() => {
     return localStorage.getItem("activeListName") || "";
   });
@@ -39,17 +39,18 @@ export function ActiveListPage() {
 
   return (
     <main className="active-list-page">
-      <ListName listName={listName} setListName={setListName} />
-      <AddItem onAddItem={handleAddItem} />
-      <MyShoppingItems items={items} setItems={setItems} />
-      <Total items={items} />
+      <ListName listName={listName} setListName={setListName} t={t} />
+      <AddItem onAddItem={handleAddItem} t={t} />
+      <MyShoppingItems items={items} setItems={setItems} t= {t} />
+      <Total items={items} t= {t} />
       <div className="list-actions">
-      <ShareList listName={listName} items={items} />
+      <ShareList listName={listName} items={items} t={t} language={language} />
       <CompleteList
         items={items}
         listName={listName}
         setItems={setItems}
         setListName={setListName}
+         t= {t}
       />
       </div>
     </main>

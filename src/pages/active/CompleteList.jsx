@@ -1,13 +1,13 @@
 import { calculateTotal } from "./calculateTotal";
-export function CompleteList({ items, listName, setItems, setListName }) {
+export function CompleteList({ items, listName, setItems, setListName, t }) {
   function handleCompleteList() {
     if (!listName.trim()) {
-      alert("Please enter a shopping list name.");
+      alert(t.enterListNameAlert);
       return;
     }
 
     if (items.length === 0) {
-      alert("Please add at least one item.");
+      alert(t.addAtLeastOneItemAlert);
       return;
     }
 
@@ -28,12 +28,12 @@ export function CompleteList({ items, listName, setItems, setListName }) {
     setListName("");
     localStorage.removeItem("activeItems");
     localStorage.removeItem("activeListName");
-    alert("Your shopping list has been saved successfully!");
+    alert(t.listSavedAlert);
   }
 
  return (
     <div className="complete-list">
-        <button onClick={handleCompleteList}>Complete List</button>
+        <button onClick={handleCompleteList}> {t.completeList}</button>
     </div>
 );
 }

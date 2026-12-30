@@ -1,6 +1,7 @@
+
 import { useState } from "react";
 
-export function MyShoppingItems({ items, setItems }) {
+export function MyShoppingItems({ items, setItems, t }) {
   const [priceInput, setPriceInput] = useState({});
 
   function handlePriceInputChange(index, newPrice) {
@@ -20,6 +21,7 @@ export function MyShoppingItems({ items, setItems }) {
         }
       }),
     );
+
     const updatedInputs = { ...priceInput };
     delete updatedInputs[index];
     setPriceInput(updatedInputs);
@@ -39,18 +41,18 @@ export function MyShoppingItems({ items, setItems }) {
 
   return (
     <div className="shopping-items">
-      <h2>My Shopping Items</h2>
+      <h2>{t.myShoppingItems}</h2>
 
       <div className="shopping-items-header">
-    <div className="header-item-details">
-        <span>Item Name</span>
-        <span>Quantity</span>
-    </div>
+        <div className="header-item-details">
+          <span>{t.itemName}</span>
+          <span>{t.quantity}</span>
+        </div>
 
-    <span className="header-price">Price</span>
-    <span className="header-save"></span>
-    <span className="header-status">Status</span>
-</div>
+        <span className="header-price">{t.price}</span>
+        <span className="header-save"></span>
+        <span className="header-status">{t.status}</span>
+      </div>
 
       <div className="shopping-items-list">
         {items.map((item, index) => {
@@ -58,11 +60,10 @@ export function MyShoppingItems({ items, setItems }) {
             <div className="shopping-item" key={item.name}>
               <div className="shopping-item-details">
                 <div className="item-details">
+                  <span className="item-name">{item.name}</span>
+                  <span className="item-quantity">{item.quantity}</span>
+                </div>
 
-    <span className="item-name">{item.name}</span>
-    <span className="item-quantity">{item.quantity}</span>
-
-                  </div>
                 <input
                   type="number"
                   onChange={(event) =>
@@ -70,20 +71,22 @@ export function MyShoppingItems({ items, setItems }) {
                   }
                   value={priceInput[index] ?? item.price}
                 />
+
                 <button
                   onClick={() => handlePriceChange(index, priceInput[index])}
                 >
-                  Save
+                  {t.save}
                 </button>
+
                 <select
                   value={item.status}
                   onChange={(event) =>
                     handleStatusChange(index, event.target.value)
                   }
                 >
-                  <option>Not Updated</option>
-                  <option>Bought</option>
-                  <option>Missed</option>
+                  <option value="Not Updated">{t.notUpdated}</option>
+                  <option value="Bought">{t.bought}</option>
+                  <option value="Missed">{t.missed}</option>
                 </select>
               </div>
             </div>

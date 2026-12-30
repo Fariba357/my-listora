@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-export function AddItem({ onAddItem }){
+export function AddItem({ onAddItem, t}){
         const [newItem, setNewItem] = useState("");
         const [newQuantity, setNewQuantity] = useState("");
 
@@ -20,11 +20,11 @@ export function AddItem({ onAddItem }){
         <div className = "add-item"> 
             <input type="text" value={newItem} onChange={(event)=>{
                 setNewItem(event.target.value)
-            }} placeholder="Enter item name" />
+            }} placeholder={t.itemNamePlaceholder} />
 
-            <input type="text" value={newQuantity} onChange={(event)=>{setNewQuantity(event.target.value)}} placeholder="Quantity"/>
+            <input type="text" value={newQuantity} onChange={(event)=>{setNewQuantity(event.target.value)}} placeholder={t.quantityPlaceholder}/>
             
-            <button onClick={handleAddItem}>Add Item</button>
+            <button onClick={handleAddItem}>{t.addItemButton}</button>
             </div>
            
     );

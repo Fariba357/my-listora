@@ -29,7 +29,9 @@ const t = translations[language];
         <div className="page-content">
             <Routes>
                 <Route path="/" element={<HomePage t={t} />} />
-                <Route path="/active" element={<ActiveListPage />} />
+                
+                <Route path="/active"  element={<ActiveListPage t={t} language={language} />}/>
+
                 <Route path="/previous" element={<PreviousListsPage />} />
                 <Route path="/about" element={<AboutPage />} />
             </Routes>
