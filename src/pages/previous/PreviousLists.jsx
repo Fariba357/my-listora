@@ -1,7 +1,7 @@
 
 import {PreviousListItem} from './PreviousListItem'
 
-export function PreviousLists({previousLists, setPreviousLists}){
+export function PreviousLists({previousLists, setPreviousLists, t}){
     return(
         <div className="previous-lists">
             {previousLists.map((previousListItem, index)=>
@@ -9,7 +9,8 @@ export function PreviousLists({previousLists, setPreviousLists}){
             index={index}
     previousListItem={previousListItem}
     previousLists={previousLists}
-    setPreviousLists={setPreviousLists} />
+    setPreviousLists={setPreviousLists}
+    t={t} />
             )}
         </div>
     );

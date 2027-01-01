@@ -32,7 +32,7 @@ const t = translations[language];
                 
                 <Route path="/active"  element={<ActiveListPage t={t} language={language} />}/>
 
-                <Route path="/previous" element={<PreviousListsPage />} />
+                <Route path="/previous" element={<PreviousListsPage t={t} />} />
                 <Route path="/about" element={<AboutPage />} />
             </Routes>
         </div>

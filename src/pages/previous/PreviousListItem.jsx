@@ -1,9 +1,10 @@
 import {useState} from 'react';
 import { PreviousListDetails } from './PreviousListDetails';
-export function PreviousListItem({previousListItem, previousLists, setPreviousLists, index}){
+
+export function PreviousListItem({previousListItem, previousLists, setPreviousLists, index, t}){
     const [showDetails, setShowDetails] = useState(false);
     function handleDelete() {
-    const confirmDelete = window.confirm("Are you sure you want to delete this shopping list?");
+    const confirmDelete = window.confirm(t.deleteListConfirmation);
 
     if (!confirmDelete) {
         return;
@@ -21,11 +22,11 @@ export function PreviousListItem({previousListItem, previousLists, setPreviousLi
         <div className="previous-list-item">
         <h2 onClick={()=>setShowDetails(!showDetails)}>{previousListItem.listName}</h2>
         <p>{previousListItem.total}</p>
-        <button onClick={handleDelete}>Delete List</button>
+        <button onClick={handleDelete}>{t.deleteList}</button>
         
         {showDetails && (
             
-        <PreviousListDetails previousListItem={previousListItem} />
+        <PreviousListDetails previousListItem={previousListItem} t={t} />
         
      )}
         </div>

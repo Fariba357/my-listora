@@ -45,6 +45,10 @@ email: "Email",
 whatsapp: "WhatsApp",
 telegram: "Telegram",
 notEntered: "Not entered",
+// previous list
+previousShoppingListsTitle: "Previous Shopping Lists",
+deleteList: "Delete List",
+deleteListConfirmation: "Are you sure you want to delete this shopping list?",
 
     },
 
@@ -94,5 +98,9 @@ email: "ایمیل",
 whatsapp: "واتساپ",
 telegram: "تلگرام",
 notEntered: "وارد نشده",
+//previous list
+previousShoppingListsTitle: "فهرست‌های خرید قبلی",
+deleteList: "حذف فهرست",
+deleteListConfirmation: "آیا مطمئن هستید که می‌خواهید این فهرست خرید را حذف کنید؟",
     },
 };

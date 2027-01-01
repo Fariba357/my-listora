@@ -1,16 +1,16 @@
 
-export function PreviousListDetails({ previousListItem }) {
+export function PreviousListDetails({ previousListItem, t }) {
     return (
         <div className="previous-list-details">
-            <h3>Shopping Items</h3>
+            <h3>{t.myShoppingItems}</h3>
 
             <div className="shopping-items-header">
                 <div className="header-item-details">
-                    <span>Item Name</span>
-                    <span>Quantity</span>
+                    <span>{t.itemName}</span>
+                    <span>{t.quantity}</span>
                 </div>
-                <span className="header-price">Price</span>
-                <span className="header-status">Status</span>
+                <span className="header-price">{t.price}</span>
+                <span className="header-status">{t.status}</span>
             </div>
 
             <div className="shopping-items-list">
@@ -31,8 +31,12 @@ export function PreviousListDetails({ previousListItem }) {
                             </span>
 
                             <span className="item-status">
-                                {item.status}
-                            </span>
+    {item.status === "Not Updated"
+        ? t.notUpdated
+        : item.status === "Bought"
+        ? t.bought
+        : t.missed}
+</span>
                         </div>
                     </div>
                 ))}
